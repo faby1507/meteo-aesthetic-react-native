@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "ProgettoFunzionante",
-    "slug": "ProgettoFunzionante",
+    "name": "Meteo Aesthetic",
+    "slug": "progetto-funzionante",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -10,17 +10,19 @@
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#e8c3f2"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.faby.meteoaesthetic"
     },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.faby.meteoaesthetic"
     },
     "web": {
       "favicon": "./assets/favicon.png"
